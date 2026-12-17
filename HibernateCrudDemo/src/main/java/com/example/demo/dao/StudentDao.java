@@ -8,6 +8,7 @@ import com.example.demo.entity.Student;
 public interface StudentDao  {
 	// Adds a new student entity to the database.
 	public void save(Student theStudent);
+	//no return
 	
 	// Finds a student by its primary key.
 	public Student findById(Integer id);
